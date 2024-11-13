@@ -1,4 +1,9 @@
+
+<img src='https://github.com/user-attachments/assets/fbf23a93-0000-4908-b04f-b812f384fbbb' width="600" />
+
+
 En React, las `prop validations` ayudan a asegurar que los componentes reciban las propiedades (`props`) en el tipo y formato correctos. Estas validaciones son útiles para evitar errores en tiempo de ejecución y mejorar la legibilidad del código. A continuación se explica cómo implementarlas utilizando `PropTypes`.
+
 
 ## 1. Instalación de PropTypes
 
